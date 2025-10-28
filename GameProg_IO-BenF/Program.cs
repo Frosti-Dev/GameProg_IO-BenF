@@ -5,12 +5,12 @@ using System.Text;
 using System.Threading.Tasks;
 using System.IO;
 using System.Threading;
+using System.Diagnostics;
 
 namespace GameProg_IO_BenF
 {
     internal class Program
     {
-
 
         static void Main(string[] args)
         {
@@ -40,10 +40,25 @@ namespace GameProg_IO_BenF
 
                 if(userInput.Length == 3)
                 {
-                   File.WriteAllText(path, $"{randomscore} {userInput}");
-                   break;
+                    scores.Add ($"{randomscore} {userInput}");
+                    scores.Sort();
+                    scores.Reverse();
+                    File.WriteAllLines(path, scores);
+                    break;
                 }
+
             }
+
+            Console.WriteLine("Scores:");
+            
+            foreach (string score in scores)
+            {
+                Console.WriteLine(score);
+            }
+
+            Process notepad = Process.Start("notepad.exe", path);
+            notepad.WaitForExit();
+            Console.WriteLine("Notepad was closed");
 
             Console.ReadKey(true);
 
