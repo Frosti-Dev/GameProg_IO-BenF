@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\w0527459\\Documents\\GameProg_IO-BenF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A0AC2EF-8A3D-44EC-9ACC-54A682600489}|GameProg_IO-BenF\\GameProg_IO-BenF.csproj|c:\\users\\w0527459\\documents\\gameprog_io-benf\\gameprog_io-benf\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A0AC2EF-8A3D-44EC-9ACC-54A682600489}|GameProg_IO-BenF\\GameProg_IO-BenF.csproj|solutionrelative:gameprog_io-benf\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A0AC2EF-8A3D-44EC-9ACC-54A682600489}|GameProg_IO-BenF\\GameProg_IO-BenF.csproj|c:\\users\\w0527459\\documents\\gameprog_io-benf\\gameprog_io-benf\\data\\score.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6A0AC2EF-8A3D-44EC-9ACC-54A682600489}|GameProg_IO-BenF\\GameProg_IO-BenF.csproj|solutionrelative:gameprog_io-benf\\data\\score.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\w0527459\\Documents\\GameProg_IO-BenF\\GameProg_IO-BenF\\Program.cs",
+              "RelativeDocumentMoniker": "GameProg_IO-BenF\\Program.cs",
+              "ToolTip": "C:\\Users\\w0527459\\Documents\\GameProg_IO-BenF\\GameProg_IO-BenF\\Program.cs",
+              "RelativeToolTip": "GameProg_IO-BenF\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T17:40:20.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "score.txt",
+              "DocumentMoniker": "C:\\Users\\w0527459\\Documents\\GameProg_IO-BenF\\GameProg_IO-BenF\\Data\\score.txt",
+              "RelativeDocumentMoniker": "GameProg_IO-BenF\\Data\\score.txt",
+              "ToolTip": "C:\\Users\\w0527459\\Documents\\GameProg_IO-BenF\\GameProg_IO-BenF\\Data\\score.txt",
+              "RelativeToolTip": "GameProg_IO-BenF\\Data\\score.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-28T18:51:56.589Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

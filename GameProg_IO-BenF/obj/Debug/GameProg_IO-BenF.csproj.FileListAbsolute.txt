@@ -1,0 +1,9 @@
+C:\Users\w0527459\Documents\GameProg_IO-BenF\GameProg_IO-BenF\bin\Debug\Data\score.txt
+C:\Users\w0527459\Documents\GameProg_IO-BenF\GameProg_IO-BenF\bin\Debug\GameProg_IO-BenF.exe.config
+C:\Users\w0527459\Documents\GameProg_IO-BenF\GameProg_IO-BenF\bin\Debug\GameProg_IO-BenF.exe
+C:\Users\w0527459\Documents\GameProg_IO-BenF\GameProg_IO-BenF\bin\Debug\GameProg_IO-BenF.pdb
+C:\Users\w0527459\Documents\GameProg_IO-BenF\GameProg_IO-BenF\obj\Debug\GameProg_IO-BenF.csproj.AssemblyReference.cache
+C:\Users\w0527459\Documents\GameProg_IO-BenF\GameProg_IO-BenF\obj\Debug\GameProg_IO-BenF.csproj.CoreCompileInputs.cache
+C:\Users\w0527459\Documents\GameProg_IO-BenF\GameProg_IO-BenF\obj\Debug\GameProg_IO-BenF.exe
+C:\Users\w0527459\Documents\GameProg_IO-BenF\GameProg_IO-BenF\obj\Debug\GameProg_IO-BenF.pdb
+C:\Users\w0527459\Documents\GameProg_IO-BenF\GameProg_IO-BenF\obj\Debug\GameProg_IO-BenF.exe.config
